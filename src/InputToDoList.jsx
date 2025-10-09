@@ -25,7 +25,7 @@ export default function InputToDoList({ setToDoCount,setToDoCompleted }) {
         <div >
             <div className="InputContainer">
                 <div className="inb">
-                    <input onChange={(e)=>setToDo(e.target.value)} className="input" type="text" placeholder="Write Your To Do List Here." value={ToDo} />
+                    <input onChange={(e)=>setToDo(e.target.value)} className="input" type="text" placeholder="Write Your To Do List Here.  " value={ToDo} />
                <button onClick={handleClick} className="button">Add</button>
                 <br />
                 </div> 
