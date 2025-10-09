@@ -1,31 +1,50 @@
 .navHead{
     margin: 0;
-    padding: 0;
+    padding: 5;
     width: 100%;
     height: 70px;
     border-radius: 25px;
-        box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
-
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: space-around;
 }
 .h1{
     font-family: Arial, Helvetica, sans-serif;color: rgb(10, 9, 10);
     text-align: center;
-    margin: 0;
+    margin:0;
     padding: 0;
     padding-top: 20px;
+    font-size: 25px;
+
+}
+.p{
+    font-size: 13px;
+    padding-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
 }
 .InputContainer{
     display: flex; 
+    flex-direction: column;
+    gap: 8px;
     justify-content: center;
     margin: auto;
     border-radius: 15px;
     width: 75%;
-    height: 100px;
+    height: 110px;
     margin-bottom: 45px;
     margin-top: 70px;
     box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
-    padding: 0px 15px;
+    padding: 15px 20px 5px 10px;
 
+}
+.inb{
+    display: flex;
+}
+.message {
+    color: gray; 
+    font-size: 14px;
+    text-align: center;
 }
 .input{
     width: 80%;
@@ -36,7 +55,7 @@
     height: 40px;
     margin: auto;
     border: none;
-    padding-right: 10px;
+    padding-right: 0px;
 
 }
 .input:focus{
@@ -68,15 +87,24 @@
     cursor: pointer;
 
 }
-.card button{
+.card .button1{
     position: absolute;
-    right: 20px;
+    right: 50px;
     top: 10px;
     color: rgb(0, 0, 0);
     background-color: white;
     border: none;
     font-size: 20px;
     font-weight: bolder;
+    cursor: pointer;
+}
+.card .button2{
+    position: absolute;
+    right: 10px;
+    top: 7px;
+    background-color: white;
+    border: none;
+    font-size: 20px;
     cursor: pointer;
 }
 .card button:hover{
